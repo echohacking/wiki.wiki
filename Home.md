@@ -17,7 +17,7 @@ Note that you will need to supply external power to the card reader as the +3v o
 4. Using a UART-USB reader connect to the serial terminal using the pinout in the diagram above in step 2
 You can use a program like putty or other various software to read from the USB reader. The (insert compatible UART-USB reader) device worked well and can be found on the Amazon store.
 5. Power on the Echo using the power cable supplied by Amazon.
-5. You should see a U-Boot log, fofrllowed by a login prompt. The username:password is
+5. You should see a U-Boot log, followed by a login prompt. The username:password is (need to ask hooloovoo)
 ```
 username:password
 ```
