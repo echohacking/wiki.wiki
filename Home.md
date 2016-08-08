@@ -7,7 +7,9 @@ The pages that follow describe the methods through which our small group of inde
 ## Summary
 
 1. Format an SD card with the following  image:
+
 http://0xtech.com/debian-sd.tgz
+
 2. Connect an SD card reader to the Amazon Echo debug pins as outlined in this diagram:
 (picture needed)
 3. Using a UART-USB reader connect to the serial terminal
