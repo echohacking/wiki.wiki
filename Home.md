@@ -14,7 +14,9 @@ http://0xtech.com/debian-sd.tgz
 (picture needed)
 3. Using a UART-USB reader connect to the serial terminal
 4. You should see a U-Boot log, followed by a login prompt. The username:password is
-```username:password
+```
+username:password
+```
 
 ## Appendix
 
