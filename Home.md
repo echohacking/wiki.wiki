@@ -2,7 +2,7 @@
 
 Welcome to the "Amazon Echo Hardware Root via eMMC Debug Pins" wiki!
 
-The pages that follow describe the methods through which our small group of independent researchers have successfully rooted the Amazon Echo, allowing it to run a custom Linxu kernel and to run custom code. The basic summary of the steps is:
+The pages that follow describe the methods through which our small group of independent researchers have successfully rooted the Amazon Echo, allowing it to run a custom Linux kernel and to run custom code. The basic summary of the steps is:
 
 ## Summary
 
