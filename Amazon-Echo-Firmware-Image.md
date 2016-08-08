@@ -1,4 +1,4 @@
-# Amazon Echo Firmware Dump
+# Amazon Echo Firmware Image
 
 ## Summary
 
