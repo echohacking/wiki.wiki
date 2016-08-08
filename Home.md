@@ -22,9 +22,7 @@ You can use a program like putty or other various software to read from the USB 
 username:password
 ```
 
-## Appendix
-
-## Extra Notes
+## Notes
 
 * You can find an image of the internal filesystem from the eMMC at the following link:
 
