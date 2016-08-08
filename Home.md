@@ -25,3 +25,8 @@ username:password
 ## Appendix
 
 ## Extra Notes
+
+* You can find an image of the internal filesystem from the eMMC at the following link:
+
+https://github.com/echohacking/wiki/wiki/Amazon-Echo-Firmware-Image
+
