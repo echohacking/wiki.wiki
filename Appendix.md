@@ -8,8 +8,8 @@ https://www.dropbox.com/s/zddf21kefzfg0sf/Clinton_Cook_Paper.pdf?dl=0
 
 * Echo Internal Filesystem
 
-http://0xtech.com/debian-sd.tgz
+https://0xtech.com/debian-sd.tgz
 
 * Bootable SD Card Image
 
-http://0xtech.com/emmc.img
+https://0xtech.com/emmc.img
