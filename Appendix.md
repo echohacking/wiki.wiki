@@ -4,7 +4,7 @@ Below is a list of helpful resources for you, the reader.
 
 * The Whitepaper Ike Clinton and Lance Cook Co-Authored
 
-https://github.com/echohacking/wiki/wiki
+https://www.dropbox.com/s/zddf21kefzfg0sf/Clinton_Cook_Paper.pdf?dl=0
 
 * Echo Internal Filesystem
 
