@@ -8,7 +8,7 @@
 ```
 (API key directory)
 ```
-2. The Amazon OTA-update service appears to pull from an 
+
 
 NOTE: The API key in the filesystem image has been redacted
 
