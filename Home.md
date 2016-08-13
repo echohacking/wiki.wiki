@@ -23,7 +23,7 @@ You can use a program like putty or other various software to read from the USB 
 
 6. You should see a U-Boot log, followed by a login prompt. The username:password is (need to ask hooloovoo)
 ```
-username:password
+root:echo
 ```
 
 ## Notes
