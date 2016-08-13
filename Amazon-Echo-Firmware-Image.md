@@ -11,9 +11,6 @@
 
 
 NOTE: The API key in the filesystem image has been redacted
-
-## Download
-You can find a dump of the internal filesystem at the link below:
  
-http://0xtech.com/emmc.img
+
 
