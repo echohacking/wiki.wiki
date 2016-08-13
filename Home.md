@@ -12,7 +12,7 @@ http://0xtech.com/debian-sd.tgz
 
 2. Connect an SD card adapter to the Amazon Echo debug pins as outlined in this diagram:
 
-![Echo Debug Pinout](http://imgur.com/a/J4w9F)
+![Echo Debug Pinout](http://i.imgur.com/Jh0eXFJ.png)
 
 Note that you will need to supply external power to the card reader as the +3v on the Echo is not active
 
