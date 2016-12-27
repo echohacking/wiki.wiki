@@ -8,8 +8,8 @@ https://vanderpot.com/Clinton_Cook_Paper.pdf
 
 * Echo Internal Filesystem
 
-https://0xtech.com/debian-sd.tgz
+https://0xtech.com/emmc.img
 
 * Bootable SD Card Image
 
-https://0xtech.com/emmc.img
+https://0xtech.com/debian-sd.tgz
