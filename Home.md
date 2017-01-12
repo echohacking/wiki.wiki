@@ -6,3 +6,11 @@ This wiki contains information on debugging ports and software running on severa
 * [Amazon Echo](Echo)
 * [Amazon Echo Dot v1](Echo Dot)
 * [Amazon Echo Dot v2](Echo Dot v2)
+
+## Special Thanks
+
+Special thanks goes out to all the contributors and independent researchers who helped get this project going!
+* echotalk.org
+* (list of people from echotalk.slack.com)
+* (list of people from reddit)
+* Anon
