@@ -4,9 +4,7 @@ The pages that follow describe the methods through which our small group of inde
 
 ## Summary
 
-1. Format an SD card with the following  image:
-
-http://0xtech.com/debian-sd.tgz [broken link]
+1. Format an SD card with this image: [debian-sd.tgz](http://f.vanderpot.com/echo/debian-sd.tgz)
 
 2. Connect an SD card adapter to the Amazon Echo debug pins as outlined in this diagram:
 
@@ -29,7 +27,7 @@ root:echo
 ## Resources
 
 * The [Whitepaper](https://vanderpot.com/Clinton_Cook_Paper.pdf) Ike Clinton and Lance Cook Co-Authored
-* [Echo Internal Filesystem](https://0xtech.com/emmc.img)
-* [Bootable SD Card Image](https://0xtech.com/debian-sd.tgz)
+* [Echo Internal Filesystem](http://f.vanderpot.com/echo/emmc.img)
+* [Bootable SD Card Image](http://f.vanderpot.com/echo/debian-sd.tgz)
 
 
