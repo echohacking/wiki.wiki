@@ -1,36 +1,8 @@
-# Amazon Echo Hardware Root via eMMC Debug Pins
+#Echohacking Wiki
 
-Welcome to the "Amazon Echo Hardware Root via eMMC Debug Pins" wiki!
+This wiki contains information on debugging ports and software running on several of Amazon's Echo devices. Each device has its own separate page. You can find links to each device below.
 
-The pages that follow describe the methods through which our small group of independent researchers have successfully rooted the Amazon Echo, allowing it to run a custom Linux kernel and to run custom code. The basic summary of the steps is:
-
-## Summary
-
-1. Format an SD card with the following  image:
-
-http://0xtech.com/debian-sd.tgz [broken link]
-
-2. Connect an SD card adapter to the Amazon Echo debug pins as outlined in this diagram:
-
-![Echo Debug Pinout](http://i.imgur.com/Jh0eXFJ.png)
-
-Note that you will need to supply external power to the card reader as the +3v on the Echo is not active
-
-3. Insert the previously formatted SD card into the adapter
-
-4. Using a UART-USB reader connect to the serial terminal using the pinout in the diagram above in step 2
-You can use a program like putty or other various software to read from the USB reader. The [Armorview PL2303](https://www.amazon.com/Armorview-PL2303HX-RS232-Module-Converter/dp/B008AGDTA4) device should work well and can be found on the Amazon store.
-
-5. Power on the Echo using the power cable supplied by Amazon.
-
-6. You should see a U-Boot log, followed by a login prompt. The username:password is:
-```
-root:echo
-```
-
-## Notes
-
-* You can (no longer) find an image of the internal filesystem from the eMMC at the following link:
-
-https://github.com/echohacking/wiki/wiki/Amazon-Echo-Firmware-Image
-
+## Devices
+* [Amazon Echo](Echo)
+* [Amazon Echo Dot v1](Echo Dot)
+* [Amazon Echo Dot v2](Echo Dot v2)
