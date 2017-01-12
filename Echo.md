@@ -8,7 +8,7 @@ The pages that follow describe the methods through which our small group of inde
 
 2. Connect an SD card adapter to the Amazon Echo debug pins as outlined in this diagram:
 
-![Echo Debug Pinout](http://i.imgur.com/Jh0eXFJ.png)
+![Echo Debug Pinout](https://github.com/echohacking/wiki/blob/master/resources/pinout.png?raw=true)
 
 Note that you will need to supply external power to the card reader as the +3v on the Echo is not active
 
