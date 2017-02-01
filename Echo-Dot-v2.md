@@ -18,3 +18,4 @@ finished. total time: 0.002s
     kindle-full_biscuit-272.5.6.4_user_564196920.bin)
 * [Exploring-the-amazon-echo-dot-part-1](https://medium.com/@micaksica/exploring-the-amazon-echo-dot-part-1-intercepting-firmware-updates-c7e0f9408b59#.4blej5op2)
 * [Exploring-the-amazon-echo-dot-part-2](https://medium.com/@micaksica/exploring-the-amazon-echo-dot-part-2-into-mediatek-utility-hell-b452f62e5e87#.yexcrv850)
+* [Topic on XDA about the Echo Dot 2nd generation](https://forum.xda-developers.com/android/help/amazon-echo-dot-locked-hardware-t3512349)
