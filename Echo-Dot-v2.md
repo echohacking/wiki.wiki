@@ -13,3 +13,6 @@ finished. total time: 0.002s
 
 ## Resources
 * [Teardown: Amazon Echo Dot 2 - EEVBlog Forum](http://www.eevblog.com/forum/reviews/teardown-amazon-echo-dot-2/)
+* [Firmware: Amazon Echo Dot 2 - Version 564196920](https://blog.padil.la/2017/01/20/amazon-echo-dot-system-image/)
+  [Direct link:] (http://amzdigitaldownloads.edgesuite.net/obfuscated-otav3-9/1b9718ec2da663bb299676df977055c9/update-     
+    kindle-full_biscuit-272.5.6.4_user_564196920.bin)
