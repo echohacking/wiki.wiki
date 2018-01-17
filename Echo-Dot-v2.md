@@ -18,3 +18,4 @@ finished. total time: 0.002s
 * [Exploring the Amazon Echo Dot, Part 1](https://medium.com/@micaksica/exploring-the-amazon-echo-dot-part-1-intercepting-firmware-updates-c7e0f9408b59#.4blej5op2)
 * [Exploring the Amazon Echo Dot, Part 2](https://medium.com/@micaksica/exploring-the-amazon-echo-dot-part-2-into-mediatek-utility-hell-b452f62e5e87#.yexcrv850)
 * [Topic on XDA about the Echo Dot 2nd generation](https://forum.xda-developers.com/android/help/amazon-echo-dot-locked-hardware-t3512349)
+* [eMMC pinout, how to read the firmware from the device and dissecting the various api's used on Echo Dot 2nd generation](http://www.brimorlabsblog.com/)
