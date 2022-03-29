@@ -15,7 +15,7 @@ Note that you will need to supply external power to the card reader as the +3v o
 3. Insert the previously formatted SD card into the adapter
 
 4. Using a UART-USB reader connect to the serial terminal using the pinout in the diagram above in step 2
-You can use a program like putty or other various software to read from the USB reader. The [Armorview PL2303](https://www.amazon.com/Armorview-PL2303HX-RS232-Module-Converter/dp/B008AGDTA4) device should work well and can be found on the Amazon store.
+You can use a program like putty or other various software to read from the USB reader. The [Armorview PL2303](https://www.amazon.com/Armorview-PL2303HX-RS232-Module-Converter/dp/B008AGDTA4) device should work well and can be found on the Amazon store.The ttl should be set to 1.8v.
 
 5. Power on the Echo using the power cable supplied by Amazon.
 
