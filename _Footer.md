@@ -1,1 +1,0 @@
-the link of SD card image is not work to me ，could you give me another one？
