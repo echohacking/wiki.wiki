@@ -17,8 +17,9 @@ The basic summary of the steps is:
 
 3. Insert the previously formatted SD card into the adapter
 
-4. Using a UART-USB reader connect to the serial terminal using the pinout in the diagram above in step 2
-You can use a program like putty or other various software to read from the USB reader. The [Armorview PL2303](https://www.amazon.com/Armorview-PL2303HX-RS232-Module-Converter/dp/B008AGDTA4) device should work well and can be found on the Amazon store.The ttl should be set to 1.8v.
+4. Using a UART-USB reader connect to the serial terminal using the pinout in the diagram above in step 2.  
+You can use a program like putty or other various software to read from the USB reader.  
+The [Armorview PL2303](https://www.amazon.com/dp/B008AGDTA4) device should work well and can be found on the Amazon store. (TTL should be set to 1.8V)
 
 5. Power on the Echo using the power cable supplied by Amazon.
 
@@ -27,10 +28,13 @@ You can use a program like putty or other various software to read from the USB 
 root:echo
 ```
 
+<br>
+<hr>
+<br>
+
 ## Resources
 
 * The [Whitepaper](https://vanderpot.com/Clinton_Cook_Paper.pdf) Ike Clinton and Lance Cook Co-Authored
 * [Echo Internal Filesystem](https://mega.nz/#!gk5FFKxT!NJTh20N3xkS8P_cRos05CWvE9KgACHc-lrUZJKiZKN8) ([mirror](http://f.vanderpot.com/echo/emmc.img))
 * [Bootable SD Card Image](https://mega.nz/#!dpASzSTD!9uYMQeIt7UOey1ni40FrhMuOihfT5YBySGU8Bgpm6IQ) ([mirror](http://f.vanderpot.com/echo/debian-sd.tgz))
 * [The echoroot project](https://andrerh.gitlab.io/echoroot/)
-
