@@ -1,0 +1,1 @@
+Holding the dot button and minus button during boot presents a different boot mode.
