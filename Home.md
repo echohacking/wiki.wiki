@@ -6,6 +6,7 @@ This wiki contains information on debugging ports and software running on severa
 * [Amazon Echo](Echo)
 * [Echo Dot](Echo-Dot)
 * [Echo Dot v2](Echo-Dot-v2)
+* [Echo Dot v3](Echo-Dot-v3)
 
 ## Special Thanks
 
