@@ -4,7 +4,7 @@ This wiki contains information on debugging ports and software running on severa
 
 ## Devices
 * [Amazon Echo](Echo) (SK705DI)
-* [Echo Dot](Echo-Dot) (S04WQR)
+* [Echo Dot](Echo-Dot-(S04WQR)) (S04WQR)
 * [Echo Dot v2](Echo-Dot-v2)
 * [Echo Dot v3](Echo-Dot-v3)
 * [Echo Dot v4](Echo-Dot-v4)
