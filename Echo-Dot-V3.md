@@ -15,6 +15,7 @@ Due to space constraints it runs a stripped-down version of Fire OS (Android).
 (main focus of this paper was the eMMC model D9N29T - except for a tiny mistake: Figure 3 shows the testpoints for a C78MP8)
 * [Brian Dorey: Echo Dot 3rd Gen Digging Deeper](https://www.briandorey.com/post/echo-dot-3rd-gen-digging-deeper) (D9N29T model)
 * [Brian Dorey: Amazon Echo Dot 3rd Gen Smart Speaker with Clock Teardown](https://www.briandorey.com/post/echo-dot-3rd-gen-smart-speaker-with-clock-teardown) (36EBT3 model, same PCBs as the C78MP8)
+* [r0rtiz: Amazon Echo Dot 3rd Gen Unlock/TWRP/Unbrick](https://xdaforums.com/t/unlock-root-twrp-unbrick-amazon-echo-dot-3rd-gen-2018-donut.4801400/)
 
 
 ## Notes:
